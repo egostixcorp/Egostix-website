@@ -116,6 +116,12 @@ const Footer = () => {
         </div>
       </div>
 
+      <div className="w-full text-center select-none overflow-hidden my-8 tablet:my-12 px-4">
+        <h1 className="font-ego text-[14vw] tablet:text-[13vw] desktop:text-[24vw] font-bold text-EgostixBlue leading-none tracking-tight">
+          Egostix
+        </h1>
+      </div>
+
       <div className="border-t py-4 text-center text-xs text-neutral-500">
         © {year} Egostix Engineering Pvt. Ltd. All rights reserved.
       </div>
